@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Rounded Background -->
+    <path
+        android:pathData="M12,0h48a12,12 0 0 1 12,12v48a12,12 0 0 1 -12,12h-48a12,12 0 0 1 -12,-12v-48a12,12 0 0 1 12,-12z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="72"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#1E88E5" android:offset="0.0" />
+                <item android:color="#1565C0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Display screen -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M16,14h40a4,4 0 0 1 4,4v10a4,4 0 0 1 -4,4h-40a4,4 0 0 1 -4,-4v-10a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M44,20h8v2h-8zM30,20h10v2h-10z" />
+    <!-- Buttons grid -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M16,36h8v6h-8zM28,36h8v6h-8zM40,36h8v6h-8zM16,46h8v6h-8zM28,46h8v6h-8zM40,46h8v6h-8zM16,56h8v6h-8zM28,56h8v6h-8zM40,56h8v6h-8z" />
+    <!-- Action buttons (orange accent) -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M52,36h8v6h-8zM52,46h8v6h-8zM52,56h8v6h-8z" />
+</vector>

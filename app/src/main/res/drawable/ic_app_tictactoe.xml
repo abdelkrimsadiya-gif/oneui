@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Rounded Background -->
+    <path
+        android:pathData="M12,0h48a12,12 0 0 1 12,12v48a12,12 0 0 1 -12,12h-48a12,12 0 0 1 -12,-12v-48a12,12 0 0 1 12,-12z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="72"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#6200EE" android:offset="0.0" />
+                <item android:color="#3700B3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Grid Lines -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M28,14h4v44h-4zM40,14h4v44h-4zM14,28h44v4h-44zM14,40h44v4h-44z" />
+    <!-- X symbol (Cyan) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M18,18l6,6 6,-6 2,2 -6,6 6,6 -2,2 -6,-6 -6,6 -2,-2 6,-6 -6,-6z" />
+    <!-- O symbol (Yellow) -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M50,46c-4.4,0 -8,3.6 -8,8s3.6,8 8,8 8,-3.6 8,-8 -3.6,-8 -8,-8zm0,12c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4 4,1.8 4,4 -1.8,4 -4,4z" />
+</vector>

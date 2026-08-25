@@ -1,0 +1,6 @@
+{
+  "name": "Mini App Store",
+  "description": "A Google Play Store inspired mock app store with offline sample apps, mini-games, and source code viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
